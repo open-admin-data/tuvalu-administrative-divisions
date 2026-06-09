@@ -1,0 +1,45 @@
+{
+  "id": "TV_nanumea_matagi",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Matagi",
+    "en": "Matagi",
+    "slug": "matagi"
+  },
+  "code": {
+    "id": "TV_nanumea_matagi",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nanumea",
+    "level": 1,
+    "name": {
+      "local": "Nanumea",
+      "en": "Nanumea",
+      "slug": "nanumea"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.669",
+    "lon": "176.119"
+  },
+  "metadata": {},
+  "source": {}
+}

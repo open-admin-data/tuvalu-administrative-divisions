@@ -1,0 +1,33 @@
+{
+  "id": "TV_nukulaelae",
+  "level": 1,
+  "level_name": {
+    "local": "Island",
+    "en": "Island"
+  },
+  "name": {
+    "local": "Nukulaelae",
+    "en": "Nukulaelae",
+    "slug": "nukulaelae"
+  },
+  "code": {
+    "id": "TV_nukulaelae",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "village": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.401",
+    "lon": "179.837"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tv/islands/nukulaelae/",
+    "api": "https://openadmindata.org/api/tv/"
+  }
+}

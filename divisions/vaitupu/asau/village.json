@@ -1,0 +1,45 @@
+{
+  "id": "TV_vaitupu_asau",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Asau",
+    "en": "Asau",
+    "slug": "asau"
+  },
+  "code": {
+    "id": "TV_vaitupu_asau",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_vaitupu",
+    "level": 1,
+    "name": {
+      "local": "Vaitupu",
+      "en": "Vaitupu",
+      "slug": "vaitupu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.49",
+    "lon": "178.68"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,19 @@
+# Nui — Tuvalu Administrative Divisions
+
+> 2 villages
+> Code: TV_nui
+> Coordinates: -7.246, 177.155
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Alamoni
+
+Code: TV_nui_alamoni, Coordinates: -7.249, 177.155
+
+
+### Manutalake
+
+Code: TV_nui_manutalake, Coordinates: -7.242, 177.148
+
+

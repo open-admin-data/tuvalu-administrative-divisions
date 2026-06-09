@@ -1,0 +1,33 @@
+{
+  "id": "TV_funafuti",
+  "level": 1,
+  "level_name": {
+    "local": "Island",
+    "en": "Island"
+  },
+  "name": {
+    "local": "Funafuti",
+    "en": "Funafuti",
+    "slug": "funafuti"
+  },
+  "code": {
+    "id": "TV_funafuti",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "village": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.494",
+    "lon": "179.187"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tv/islands/funafuti/",
+    "api": "https://openadmindata.org/api/tv/"
+  }
+}

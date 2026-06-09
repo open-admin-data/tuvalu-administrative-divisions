@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_teone",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Teone",
+    "en": "Teone",
+    "slug": "teone"
+  },
+  "code": {
+    "id": "TV_funafuti_teone",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.507",
+    "lon": "179.198"
+  },
+  "metadata": {},
+  "source": {}
+}

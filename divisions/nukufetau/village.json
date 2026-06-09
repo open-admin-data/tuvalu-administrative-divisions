@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TV_nukufetau_aulotu",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Aulotu",
+      "en": "Aulotu",
+      "slug": "aulotu"
+    },
+    "code": {
+      "id": "TV_nukufetau_aulotu",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nukufetau",
+      "level": 1,
+      "name": {
+        "local": "Nukufetau",
+        "en": "Nukufetau",
+        "slug": "nukufetau"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nukufetau",
+        "level": 1,
+        "name": {
+          "local": "Nukufetau",
+          "en": "Nukufetau",
+          "slug": "nukufetau"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.002",
+      "lon": "178.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nukufetau_maneapa",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Maneapa",
+      "en": "Maneapa",
+      "slug": "maneapa"
+    },
+    "code": {
+      "id": "TV_nukufetau_maneapa",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nukufetau",
+      "level": 1,
+      "name": {
+        "local": "Nukufetau",
+        "en": "Nukufetau",
+        "slug": "nukufetau"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nukufetau",
+        "level": 1,
+        "name": {
+          "local": "Nukufetau",
+          "en": "Nukufetau",
+          "slug": "nukufetau"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.027",
+      "lon": "178.313"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

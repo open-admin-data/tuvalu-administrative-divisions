@@ -1,0 +1,45 @@
+{
+  "id": "TV_nukulaelae_niulakita",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Niulakita",
+    "en": "Niulakita",
+    "slug": "niulakita"
+  },
+  "code": {
+    "id": "TV_nukulaelae_niulakita",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nukulaelae",
+    "level": 1,
+    "name": {
+      "local": "Nukulaelae",
+      "en": "Nukulaelae",
+      "slug": "nukulaelae"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nukulaelae",
+      "level": 1,
+      "name": {
+        "local": "Nukulaelae",
+        "en": "Nukulaelae",
+        "slug": "nukulaelae"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-10.79",
+    "lon": "179.471"
+  },
+  "metadata": {},
+  "source": {}
+}

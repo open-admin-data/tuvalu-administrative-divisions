@@ -1,0 +1,54 @@
+# Funafuti — Tuvalu Administrative Divisions
+
+> 9 villages
+> Code: TV_funafuti
+> Coordinates: -8.494, 179.187
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Alapi
+
+Code: TV_funafuti_alapi, Coordinates: -8.522, 179.197
+
+
+### Amatuku
+
+Code: TV_funafuti_amatuku, Coordinates: -8.434, 179.146
+
+
+### Fakaifou
+
+Code: TV_funafuti_fakaifou, Coordinates: -8.516, 179.2
+
+
+### Funafala
+
+Code: TV_funafuti_funafala, Coordinates: -8.593, 179.123
+
+
+### Lofeagai
+
+Code: TV_funafuti_lofeagai, Coordinates: -8.479, 179.19
+
+
+### Senala
+
+Code: TV_funafuti_senala, Coordinates: -8.519, 179.199
+
+
+### Tekavatoetoe
+
+Code: TV_funafuti_tekavatoetoe, Coordinates: -8.535, 179.182
+
+
+### Teone
+
+Code: TV_funafuti_teone, Coordinates: -8.507, 179.198
+
+
+### Vaiaku
+
+Code: TV_funafuti_vaiaku, Coordinates: -8.526, 179.194
+
+

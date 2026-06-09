@@ -1,0 +1,45 @@
+{
+  "id": "TV_nanumea_haumaefa",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Haumaefa",
+    "en": "Haumaefa",
+    "slug": "haumaefa"
+  },
+  "code": {
+    "id": "TV_nanumea_haumaefa",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nanumea",
+    "level": 1,
+    "name": {
+      "local": "Nanumea",
+      "en": "Nanumea",
+      "slug": "nanumea"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.676",
+    "lon": "176.117"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TV_nanumea_mataluafata",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Mataluafata",
+    "en": "Mataluafata",
+    "slug": "mataluafata"
+  },
+  "code": {
+    "id": "TV_nanumea_mataluafata",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nanumea",
+    "level": 1,
+    "name": {
+      "local": "Nanumea",
+      "en": "Nanumea",
+      "slug": "nanumea"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.672",
+    "lon": "176.113"
+  },
+  "metadata": {},
+  "source": {}
+}

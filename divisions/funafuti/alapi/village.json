@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_alapi",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Alapi",
+    "en": "Alapi",
+    "slug": "alapi"
+  },
+  "code": {
+    "id": "TV_funafuti_alapi",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.522",
+    "lon": "179.197"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,27 @@
+# Tuvalu Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Per-Island Data Files
+
+- [Nanumanga](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/nanumanga.txt) — 2 villages
+- [Nanumea](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/nanumea.txt) — 7 villages
+- [Niutao](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/niutao.txt) — 2 villages
+- [Nui](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/nui.txt) — 2 villages
+- [Vaitupu](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/vaitupu.txt) — 7 villages
+- [Nukufetau](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/nukufetau.txt) — 2 villages
+- [Funafuti](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/funafuti.txt) — 9 villages
+- [Nukulaelae](https://github.com/open-admin-data/tuvalu-administrative-divisions/blob/main/docs/llms-full/nukulaelae.txt) — 3 villages
+
+## Summary
+
+| Island | Villages | 
+|---|---|
+| Nanumanga | 2 | 
+| Nanumea | 7 | 
+| Niutao | 2 | 
+| Nui | 2 | 
+| Vaitupu | 7 | 
+| Nukufetau | 2 | 
+| Funafuti | 9 | 
+| Nukulaelae | 3 | 

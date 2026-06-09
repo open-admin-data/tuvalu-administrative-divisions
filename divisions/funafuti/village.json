@@ -1,0 +1,407 @@
+[
+  {
+    "id": "TV_funafuti_alapi",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Alapi",
+      "en": "Alapi",
+      "slug": "alapi"
+    },
+    "code": {
+      "id": "TV_funafuti_alapi",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.522",
+      "lon": "179.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_amatuku",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Amatuku",
+      "en": "Amatuku",
+      "slug": "amatuku"
+    },
+    "code": {
+      "id": "TV_funafuti_amatuku",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.434",
+      "lon": "179.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_fakaifou",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Fakaifou",
+      "en": "Fakaifou",
+      "slug": "fakaifou"
+    },
+    "code": {
+      "id": "TV_funafuti_fakaifou",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.516",
+      "lon": "179.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_funafala",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Funafala",
+      "en": "Funafala",
+      "slug": "funafala"
+    },
+    "code": {
+      "id": "TV_funafuti_funafala",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.593",
+      "lon": "179.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_lofeagai",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lofeagai",
+      "en": "Lofeagai",
+      "slug": "lofeagai"
+    },
+    "code": {
+      "id": "TV_funafuti_lofeagai",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.479",
+      "lon": "179.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_senala",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Senala",
+      "en": "Senala",
+      "slug": "senala"
+    },
+    "code": {
+      "id": "TV_funafuti_senala",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.519",
+      "lon": "179.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_tekavatoetoe",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tekavatoetoe",
+      "en": "Tekavatoetoe",
+      "slug": "tekavatoetoe"
+    },
+    "code": {
+      "id": "TV_funafuti_tekavatoetoe",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.535",
+      "lon": "179.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_teone",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Teone",
+      "en": "Teone",
+      "slug": "teone"
+    },
+    "code": {
+      "id": "TV_funafuti_teone",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.507",
+      "lon": "179.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_funafuti_vaiaku",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vaiaku",
+      "en": "Vaiaku",
+      "slug": "vaiaku"
+    },
+    "code": {
+      "id": "TV_funafuti_vaiaku",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_funafuti",
+        "level": 1,
+        "name": {
+          "local": "Funafuti",
+          "en": "Funafuti",
+          "slug": "funafuti"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-8.526",
+      "lon": "179.194"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

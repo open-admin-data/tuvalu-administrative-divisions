@@ -1,0 +1,525 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/tv/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/tuvalu-administrative-divisions",
+  "data": [
+    {
+      "id": "TV_nanumanga",
+      "name": {
+        "local": "Nanumanga",
+        "en": "Nanumanga",
+        "slug": "nanumanga"
+      },
+      "code": {
+        "id": "TV_nanumanga",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_nanumanga_tonga",
+          "name": {
+            "local": "Tonga",
+            "en": "Tonga",
+            "slug": "tonga"
+          },
+          "code": {
+            "id": "TV_nanumanga_tonga",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumanga_tokelau",
+          "name": {
+            "local": "Tokelau",
+            "en": "Tokelau",
+            "slug": "tokelau"
+          },
+          "code": {
+            "id": "TV_nanumanga_tokelau",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_nanumea",
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      },
+      "code": {
+        "id": "TV_nanumea",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_nanumea_hauma",
+          "name": {
+            "local": "Hauma",
+            "en": "Hauma",
+            "slug": "hauma"
+          },
+          "code": {
+            "id": "TV_nanumea_hauma",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_lolua",
+          "name": {
+            "local": "Lolua",
+            "en": "Lolua",
+            "slug": "lolua"
+          },
+          "code": {
+            "id": "TV_nanumea_lolua",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_haumaefa",
+          "name": {
+            "local": "Haumaefa",
+            "en": "Haumaefa",
+            "slug": "haumaefa"
+          },
+          "code": {
+            "id": "TV_nanumea_haumaefa",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_vao",
+          "name": {
+            "local": "Vao",
+            "en": "Vao",
+            "slug": "vao"
+          },
+          "code": {
+            "id": "TV_nanumea_vao",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_matagi",
+          "name": {
+            "local": "Matagi",
+            "en": "Matagi",
+            "slug": "matagi"
+          },
+          "code": {
+            "id": "TV_nanumea_matagi",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_mataluafata",
+          "name": {
+            "local": "Mataluafata",
+            "en": "Mataluafata",
+            "slug": "mataluafata"
+          },
+          "code": {
+            "id": "TV_nanumea_mataluafata",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nanumea_lakena",
+          "name": {
+            "local": "Lakena",
+            "en": "Lakena",
+            "slug": "lakena"
+          },
+          "code": {
+            "id": "TV_nanumea_lakena",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_niutao",
+      "name": {
+        "local": "Niutao",
+        "en": "Niutao",
+        "slug": "niutao"
+      },
+      "code": {
+        "id": "TV_niutao",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_niutao_kulia",
+          "name": {
+            "local": "Kulia",
+            "en": "Kulia",
+            "slug": "kulia"
+          },
+          "code": {
+            "id": "TV_niutao_kulia",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_niutao_teava",
+          "name": {
+            "local": "Teava",
+            "en": "Teava",
+            "slug": "teava"
+          },
+          "code": {
+            "id": "TV_niutao_teava",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_nui",
+      "name": {
+        "local": "Nui",
+        "en": "Nui",
+        "slug": "nui"
+      },
+      "code": {
+        "id": "TV_nui",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_nui_manutalake",
+          "name": {
+            "local": "Manutalake",
+            "en": "Manutalake",
+            "slug": "manutalake"
+          },
+          "code": {
+            "id": "TV_nui_manutalake",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nui_alamoni",
+          "name": {
+            "local": "Alamoni",
+            "en": "Alamoni",
+            "slug": "alamoni"
+          },
+          "code": {
+            "id": "TV_nui_alamoni",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_vaitupu",
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      },
+      "code": {
+        "id": "TV_vaitupu",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_vaitupu_asau",
+          "name": {
+            "local": "Asau",
+            "en": "Asau",
+            "slug": "asau"
+          },
+          "code": {
+            "id": "TV_vaitupu_asau",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_tumaseu",
+          "name": {
+            "local": "Tumaseu",
+            "en": "Tumaseu",
+            "slug": "tumaseu"
+          },
+          "code": {
+            "id": "TV_vaitupu_tumaseu",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_potufale",
+          "name": {
+            "local": "Potufale",
+            "en": "Potufale",
+            "slug": "potufale"
+          },
+          "code": {
+            "id": "TV_vaitupu_potufale",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_temotu",
+          "name": {
+            "local": "Temotu",
+            "en": "Temotu",
+            "slug": "temotu"
+          },
+          "code": {
+            "id": "TV_vaitupu_temotu",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_saniuta",
+          "name": {
+            "local": "Saniuta",
+            "en": "Saniuta",
+            "slug": "saniuta"
+          },
+          "code": {
+            "id": "TV_vaitupu_saniuta",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_matagi",
+          "name": {
+            "local": "Matagi",
+            "en": "Matagi",
+            "slug": "matagi"
+          },
+          "code": {
+            "id": "TV_vaitupu_matagi",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_vaitupu_motufoua",
+          "name": {
+            "local": "Motufoua",
+            "en": "Motufoua",
+            "slug": "motufoua"
+          },
+          "code": {
+            "id": "TV_vaitupu_motufoua",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_nukufetau",
+      "name": {
+        "local": "Nukufetau",
+        "en": "Nukufetau",
+        "slug": "nukufetau"
+      },
+      "code": {
+        "id": "TV_nukufetau",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_nukufetau_aulotu",
+          "name": {
+            "local": "Aulotu",
+            "en": "Aulotu",
+            "slug": "aulotu"
+          },
+          "code": {
+            "id": "TV_nukufetau_aulotu",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nukufetau_maneapa",
+          "name": {
+            "local": "Maneapa",
+            "en": "Maneapa",
+            "slug": "maneapa"
+          },
+          "code": {
+            "id": "TV_nukufetau_maneapa",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_funafuti",
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      },
+      "code": {
+        "id": "TV_funafuti",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_funafuti_lofeagai",
+          "name": {
+            "local": "Lofeagai",
+            "en": "Lofeagai",
+            "slug": "lofeagai"
+          },
+          "code": {
+            "id": "TV_funafuti_lofeagai",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_teone",
+          "name": {
+            "local": "Teone",
+            "en": "Teone",
+            "slug": "teone"
+          },
+          "code": {
+            "id": "TV_funafuti_teone",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_fakaifou",
+          "name": {
+            "local": "Fakaifou",
+            "en": "Fakaifou",
+            "slug": "fakaifou"
+          },
+          "code": {
+            "id": "TV_funafuti_fakaifou",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_senala",
+          "name": {
+            "local": "Senala",
+            "en": "Senala",
+            "slug": "senala"
+          },
+          "code": {
+            "id": "TV_funafuti_senala",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_alapi",
+          "name": {
+            "local": "Alapi",
+            "en": "Alapi",
+            "slug": "alapi"
+          },
+          "code": {
+            "id": "TV_funafuti_alapi",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_vaiaku",
+          "name": {
+            "local": "Vaiaku",
+            "en": "Vaiaku",
+            "slug": "vaiaku"
+          },
+          "code": {
+            "id": "TV_funafuti_vaiaku",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_tekavatoetoe",
+          "name": {
+            "local": "Tekavatoetoe",
+            "en": "Tekavatoetoe",
+            "slug": "tekavatoetoe"
+          },
+          "code": {
+            "id": "TV_funafuti_tekavatoetoe",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_amatuku",
+          "name": {
+            "local": "Amatuku",
+            "en": "Amatuku",
+            "slug": "amatuku"
+          },
+          "code": {
+            "id": "TV_funafuti_amatuku",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_funafuti_funafala",
+          "name": {
+            "local": "Funafala",
+            "en": "Funafala",
+            "slug": "funafala"
+          },
+          "code": {
+            "id": "TV_funafuti_funafala",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "TV_nukulaelae",
+      "name": {
+        "local": "Nukulaelae",
+        "en": "Nukulaelae",
+        "slug": "nukulaelae"
+      },
+      "code": {
+        "id": "TV_nukulaelae",
+        "iso": null
+      },
+      "village": [
+        {
+          "id": "TV_nukulaelae_pepesala",
+          "name": {
+            "local": "Pepesala",
+            "en": "Pepesala",
+            "slug": "pepesala"
+          },
+          "code": {
+            "id": "TV_nukulaelae_pepesala",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nukulaelae_nukualofa",
+          "name": {
+            "local": "Nukualofa",
+            "en": "Nukualofa",
+            "slug": "nukualofa"
+          },
+          "code": {
+            "id": "TV_nukulaelae_nukualofa",
+            "iso": null
+          }
+        },
+        {
+          "id": "TV_nukulaelae_niulakita",
+          "name": {
+            "local": "Niulakita",
+            "en": "Niulakita",
+            "slug": "niulakita"
+          },
+          "code": {
+            "id": "TV_nukulaelae_niulakita",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

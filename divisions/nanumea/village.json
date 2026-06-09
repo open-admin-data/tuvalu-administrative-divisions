@@ -1,0 +1,317 @@
+[
+  {
+    "id": "TV_nanumea_hauma",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Hauma",
+      "en": "Hauma",
+      "slug": "hauma"
+    },
+    "code": {
+      "id": "TV_nanumea_hauma",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.671",
+      "lon": "176.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_haumaefa",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Haumaefa",
+      "en": "Haumaefa",
+      "slug": "haumaefa"
+    },
+    "code": {
+      "id": "TV_nanumea_haumaefa",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.676",
+      "lon": "176.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_lakena",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lakena",
+      "en": "Lakena",
+      "slug": "lakena"
+    },
+    "code": {
+      "id": "TV_nanumea_lakena",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.648",
+      "lon": "176.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_lolua",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Lolua",
+      "en": "Lolua",
+      "slug": "lolua"
+    },
+    "code": {
+      "id": "TV_nanumea_lolua",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.674",
+      "lon": "176.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_matagi",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Matagi",
+      "en": "Matagi",
+      "slug": "matagi"
+    },
+    "code": {
+      "id": "TV_nanumea_matagi",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.669",
+      "lon": "176.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_mataluafata",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Mataluafata",
+      "en": "Mataluafata",
+      "slug": "mataluafata"
+    },
+    "code": {
+      "id": "TV_nanumea_mataluafata",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.672",
+      "lon": "176.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumea_vao",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Vao",
+      "en": "Vao",
+      "slug": "vao"
+    },
+    "code": {
+      "id": "TV_nanumea_vao",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumea",
+        "level": 1,
+        "name": {
+          "local": "Nanumea",
+          "en": "Nanumea",
+          "slug": "nanumea"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-5.68",
+      "lon": "176.121"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

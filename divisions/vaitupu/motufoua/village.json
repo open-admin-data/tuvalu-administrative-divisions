@@ -1,0 +1,45 @@
+{
+  "id": "TV_vaitupu_motufoua",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Motufoua",
+    "en": "Motufoua",
+    "slug": "motufoua"
+  },
+  "code": {
+    "id": "TV_vaitupu_motufoua",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_vaitupu",
+    "level": 1,
+    "name": {
+      "local": "Vaitupu",
+      "en": "Vaitupu",
+      "slug": "vaitupu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.491",
+    "lon": "178.694"
+  },
+  "metadata": {},
+  "source": {}
+}

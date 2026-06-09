@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_tekavatoetoe",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Tekavatoetoe",
+    "en": "Tekavatoetoe",
+    "slug": "tekavatoetoe"
+  },
+  "code": {
+    "id": "TV_funafuti_tekavatoetoe",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.535",
+    "lon": "179.182"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,10 @@
+# Data from Open Admin Data (https://openadmindata.org/tv/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/tuvalu-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.island,children_count.village,zip_codes,geo.lat,geo.lon,source_url
+TV_funafuti,1,Island,Island,Funafuti,Funafuti,funafuti,TV_funafuti,,,,,,9,,-8.494,179.187,https://openadmindata.org/tv/islands/funafuti/
+TV_nanumanga,1,Island,Island,Nanumanga,Nanumanga,nanumanga,TV_nanumanga,,,,,,2,,-6.288,176.32,https://openadmindata.org/tv/islands/nanumanga/
+TV_nanumea,1,Island,Island,Nanumea,Nanumea,nanumea,TV_nanumea,,,,,,7,,-5.672,176.098,https://openadmindata.org/tv/islands/nanumea/
+TV_niutao,1,Island,Island,Niutao,Niutao,niutao,TV_niutao,,,,,,2,,-6.109,177.342,https://openadmindata.org/tv/islands/niutao/
+TV_nui,1,Island,Island,Nui,Nui,nui,TV_nui,,,,,,2,,-7.246,177.155,https://openadmindata.org/tv/islands/nui/
+TV_nukufetau,1,Island,Island,Nukufetau,Nukufetau,nukufetau,TV_nukufetau,,,,,,2,,-8.045,178.385,https://openadmindata.org/tv/islands/nukufetau/
+TV_nukulaelae,1,Island,Island,Nukulaelae,Nukulaelae,nukulaelae,TV_nukulaelae,,,,,,3,,-9.401,179.837,https://openadmindata.org/tv/islands/nukulaelae/
+TV_vaitupu,1,Island,Island,Vaitupu,Vaitupu,vaitupu,TV_vaitupu,,,,,,7,,-7.478,178.68,https://openadmindata.org/tv/islands/vaitupu/

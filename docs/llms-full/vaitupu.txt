@@ -1,0 +1,44 @@
+# Vaitupu — Tuvalu Administrative Divisions
+
+> 7 villages
+> Code: TV_vaitupu
+> Coordinates: -7.478, 178.68
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Asau
+
+Code: TV_vaitupu_asau, Coordinates: -7.49, 178.68
+
+
+### Matagi
+
+Code: TV_vaitupu_matagi, Coordinates: -7.484, 178.69
+
+
+### Motufoua
+
+Code: TV_vaitupu_motufoua, Coordinates: -7.491, 178.694
+
+
+### Potufale
+
+Code: TV_vaitupu_potufale, Coordinates: -7.484, 178.677
+
+
+### Saniuta
+
+Code: TV_vaitupu_saniuta, Coordinates: -7.495, 178.686
+
+
+### Temotu
+
+Code: TV_vaitupu_temotu, Coordinates: -7.47, 178.672
+
+
+### Tumaseu
+
+Code: TV_vaitupu_tumaseu, Coordinates: -7.489, 178.68
+
+

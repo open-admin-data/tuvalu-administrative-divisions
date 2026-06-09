@@ -1,0 +1,19 @@
+# Nukufetau — Tuvalu Administrative Divisions
+
+> 2 villages
+> Code: TV_nukufetau
+> Coordinates: -8.045, 178.385
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Aulotu
+
+Code: TV_nukufetau_aulotu, Coordinates: -8.002, 178.355
+
+
+### Maneapa
+
+Code: TV_nukufetau_maneapa, Coordinates: -8.027, 178.313
+
+

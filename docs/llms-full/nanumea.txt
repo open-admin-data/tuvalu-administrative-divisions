@@ -1,0 +1,44 @@
+# Nanumea — Tuvalu Administrative Divisions
+
+> 7 villages
+> Code: TV_nanumea
+> Coordinates: -5.672, 176.098
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Hauma
+
+Code: TV_nanumea_hauma, Coordinates: -5.671, 176.112
+
+
+### Haumaefa
+
+Code: TV_nanumea_haumaefa, Coordinates: -5.676, 176.117
+
+
+### Lakena
+
+Code: TV_nanumea_lakena, Coordinates: -5.648, 176.069
+
+
+### Lolua
+
+Code: TV_nanumea_lolua, Coordinates: -5.674, 176.115
+
+
+### Matagi
+
+Code: TV_nanumea_matagi, Coordinates: -5.669, 176.119
+
+
+### Mataluafata
+
+Code: TV_nanumea_mataluafata, Coordinates: -5.672, 176.113
+
+
+### Vao
+
+Code: TV_nanumea_vao, Coordinates: -5.68, 176.121
+
+

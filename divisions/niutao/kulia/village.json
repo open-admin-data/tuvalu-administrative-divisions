@@ -1,0 +1,45 @@
+{
+  "id": "TV_niutao_kulia",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Kulia",
+    "en": "Kulia",
+    "slug": "kulia"
+  },
+  "code": {
+    "id": "TV_niutao_kulia",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_niutao",
+    "level": 1,
+    "name": {
+      "local": "Niutao",
+      "en": "Niutao",
+      "slug": "niutao"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_niutao",
+      "level": 1,
+      "name": {
+        "local": "Niutao",
+        "en": "Niutao",
+        "slug": "niutao"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.107",
+    "lon": "177.335"
+  },
+  "metadata": {},
+  "source": {}
+}

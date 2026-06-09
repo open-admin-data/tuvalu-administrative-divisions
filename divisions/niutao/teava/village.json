@@ -1,0 +1,45 @@
+{
+  "id": "TV_niutao_teava",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Teava",
+    "en": "Teava",
+    "slug": "teava"
+  },
+  "code": {
+    "id": "TV_niutao_teava",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_niutao",
+    "level": 1,
+    "name": {
+      "local": "Niutao",
+      "en": "Niutao",
+      "slug": "niutao"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_niutao",
+      "level": 1,
+      "name": {
+        "local": "Niutao",
+        "en": "Niutao",
+        "slug": "niutao"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.111",
+    "lon": "177.338"
+  },
+  "metadata": {},
+  "source": {}
+}

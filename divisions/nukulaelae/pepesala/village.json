@@ -1,0 +1,45 @@
+{
+  "id": "TV_nukulaelae_pepesala",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Pepesala",
+    "en": "Pepesala",
+    "slug": "pepesala"
+  },
+  "code": {
+    "id": "TV_nukulaelae_pepesala",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nukulaelae",
+    "level": 1,
+    "name": {
+      "local": "Nukulaelae",
+      "en": "Nukulaelae",
+      "slug": "nukulaelae"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nukulaelae",
+      "level": 1,
+      "name": {
+        "local": "Nukulaelae",
+        "en": "Nukulaelae",
+        "slug": "nukulaelae"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.374",
+    "lon": "179.81"
+  },
+  "metadata": {},
+  "source": {}
+}

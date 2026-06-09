@@ -1,0 +1,45 @@
+{
+  "id": "TV_vaitupu_potufale",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Potufale",
+    "en": "Potufale",
+    "slug": "potufale"
+  },
+  "code": {
+    "id": "TV_vaitupu_potufale",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_vaitupu",
+    "level": 1,
+    "name": {
+      "local": "Vaitupu",
+      "en": "Vaitupu",
+      "slug": "vaitupu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.484",
+    "lon": "178.677"
+  },
+  "metadata": {},
+  "source": {}
+}

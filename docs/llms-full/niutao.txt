@@ -1,0 +1,19 @@
+# Niutao — Tuvalu Administrative Divisions
+
+> 2 villages
+> Code: TV_niutao
+> Coordinates: -6.109, 177.342
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Kulia
+
+Code: TV_niutao_kulia, Coordinates: -6.107, 177.335
+
+
+### Teava
+
+Code: TV_niutao_teava, Coordinates: -6.111, 177.338
+
+

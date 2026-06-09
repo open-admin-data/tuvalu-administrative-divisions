@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TV_nanumanga_tokelau",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tokelau",
+      "en": "Tokelau",
+      "slug": "tokelau"
+    },
+    "code": {
+      "id": "TV_nanumanga_tokelau",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumanga",
+      "level": 1,
+      "name": {
+        "local": "Nanumanga",
+        "en": "Nanumanga",
+        "slug": "nanumanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumanga",
+        "level": 1,
+        "name": {
+          "local": "Nanumanga",
+          "en": "Nanumanga",
+          "slug": "nanumanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.28",
+      "lon": "176.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_nanumanga_tonga",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tonga",
+      "en": "Tonga",
+      "slug": "tonga"
+    },
+    "code": {
+      "id": "TV_nanumanga_tonga",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_nanumanga",
+      "level": 1,
+      "name": {
+        "local": "Nanumanga",
+        "en": "Nanumanga",
+        "slug": "nanumanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_nanumanga",
+        "level": 1,
+        "name": {
+          "local": "Nanumanga",
+          "en": "Nanumanga",
+          "slug": "nanumanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-6.294",
+      "lon": "176.32"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

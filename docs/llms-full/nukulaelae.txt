@@ -1,0 +1,24 @@
+# Nukulaelae — Tuvalu Administrative Divisions
+
+> 3 villages
+> Code: TV_nukulaelae
+> Coordinates: -9.401, 179.837
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Niulakita
+
+Code: TV_nukulaelae_niulakita, Coordinates: -10.79, 179.471
+
+
+### Nukualofa
+
+Code: TV_nukulaelae_nukualofa, Coordinates: -9.373, 179.808
+
+
+### Pepesala
+
+Code: TV_nukulaelae_pepesala, Coordinates: -9.374, 179.81
+
+

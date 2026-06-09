@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_fakaifou",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Fakaifou",
+    "en": "Fakaifou",
+    "slug": "fakaifou"
+  },
+  "code": {
+    "id": "TV_funafuti_fakaifou",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.516",
+    "lon": "179.2"
+  },
+  "metadata": {},
+  "source": {}
+}

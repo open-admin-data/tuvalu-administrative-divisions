@@ -1,0 +1,33 @@
+{
+  "id": "TV_nanumea",
+  "level": 1,
+  "level_name": {
+    "local": "Island",
+    "en": "Island"
+  },
+  "name": {
+    "local": "Nanumea",
+    "en": "Nanumea",
+    "slug": "nanumea"
+  },
+  "code": {
+    "id": "TV_nanumea",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "village": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.672",
+    "lon": "176.098"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tv/islands/nanumea/",
+    "api": "https://openadmindata.org/api/tv/"
+  }
+}

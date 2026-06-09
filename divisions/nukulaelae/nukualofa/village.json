@@ -1,0 +1,45 @@
+{
+  "id": "TV_nukulaelae_nukualofa",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Nukualofa",
+    "en": "Nukualofa",
+    "slug": "nukualofa"
+  },
+  "code": {
+    "id": "TV_nukulaelae_nukualofa",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nukulaelae",
+    "level": 1,
+    "name": {
+      "local": "Nukulaelae",
+      "en": "Nukulaelae",
+      "slug": "nukulaelae"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nukulaelae",
+      "level": 1,
+      "name": {
+        "local": "Nukulaelae",
+        "en": "Nukulaelae",
+        "slug": "nukulaelae"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-9.373",
+    "lon": "179.808"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_vaiaku",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Vaiaku",
+    "en": "Vaiaku",
+    "slug": "vaiaku"
+  },
+  "code": {
+    "id": "TV_funafuti_vaiaku",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.526",
+    "lon": "179.194"
+  },
+  "metadata": {},
+  "source": {}
+}

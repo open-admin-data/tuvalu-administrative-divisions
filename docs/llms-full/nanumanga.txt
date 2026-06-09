@@ -1,0 +1,19 @@
+# Nanumanga — Tuvalu Administrative Divisions
+
+> 2 villages
+> Code: TV_nanumanga
+> Coordinates: -6.288, 176.32
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Villages
+
+### Tokelau
+
+Code: TV_nanumanga_tokelau, Coordinates: -6.28, 176.32
+
+
+### Tonga
+
+Code: TV_nanumanga_tonga, Coordinates: -6.294, 176.32
+
+

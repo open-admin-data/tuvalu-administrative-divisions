@@ -1,0 +1,45 @@
+{
+  "id": "TV_nanumea_lakena",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Lakena",
+    "en": "Lakena",
+    "slug": "lakena"
+  },
+  "code": {
+    "id": "TV_nanumea_lakena",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nanumea",
+    "level": 1,
+    "name": {
+      "local": "Nanumea",
+      "en": "Nanumea",
+      "slug": "nanumea"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.648",
+    "lon": "176.069"
+  },
+  "metadata": {},
+  "source": {}
+}

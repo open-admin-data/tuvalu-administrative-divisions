@@ -1,0 +1,45 @@
+{
+  "id": "TV_nui_alamoni",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Alamoni",
+    "en": "Alamoni",
+    "slug": "alamoni"
+  },
+  "code": {
+    "id": "TV_nui_alamoni",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nui",
+    "level": 1,
+    "name": {
+      "local": "Nui",
+      "en": "Nui",
+      "slug": "nui"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nui",
+      "level": 1,
+      "name": {
+        "local": "Nui",
+        "en": "Nui",
+        "slug": "nui"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.249",
+    "lon": "177.155"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,66 @@
+# Tuvalu Administrative Divisions
+
+> Open dataset of Tuvalu's administrative hierarchy:
+> 8 islands, 34 villages.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total islands: 8
+- Total villages: 34
+- Coordinates: included (all levels)
+- Last updated: 2026-06-09
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All islands (JSON)](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/data/all-island.json)
+- [All villages (JSON)](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/data/all-village.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/data/schema.json)
+
+## Browse by Island
+
+- [Nanumanga](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/nanumanga/) — 2 villages
+- [Nanumea](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/nanumea/) — 7 villages
+- [Niutao](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/niutao/) — 2 villages
+- [Nui](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/nui/) — 2 villages
+- [Vaitupu](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/vaitupu/) — 7 villages
+- [Nukufetau](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/nukufetau/) — 2 villages
+- [Funafuti](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/funafuti/) — 9 villages
+- [Nukulaelae](https://github.com/open-admin-data/tuvalu-administrative-divisions/tree/main/divisions/nukulaelae/) — 3 villages
+
+## Per-Island Full Data
+
+- [Nanumanga](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/nanumanga.txt)
+- [Nanumea](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/nanumea.txt)
+- [Niutao](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/niutao.txt)
+- [Nui](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/nui.txt)
+- [Vaitupu](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/vaitupu.txt)
+- [Nukufetau](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/nukufetau.txt)
+- [Funafuti](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/funafuti.txt)
+- [Nukulaelae](https://raw.githubusercontent.com/open-admin-data/tuvalu-administrative-divisions/main/docs/llms-full/nukulaelae.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (island), 2 (village)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Tuvalu Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/tuvalu-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

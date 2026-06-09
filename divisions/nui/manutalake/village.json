@@ -1,0 +1,45 @@
+{
+  "id": "TV_nui_manutalake",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Manutalake",
+    "en": "Manutalake",
+    "slug": "manutalake"
+  },
+  "code": {
+    "id": "TV_nui_manutalake",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nui",
+    "level": 1,
+    "name": {
+      "local": "Nui",
+      "en": "Nui",
+      "slug": "nui"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nui",
+      "level": 1,
+      "name": {
+        "local": "Nui",
+        "en": "Nui",
+        "slug": "nui"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.242",
+    "lon": "177.148"
+  },
+  "metadata": {},
+  "source": {}
+}

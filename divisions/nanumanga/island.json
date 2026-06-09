@@ -1,0 +1,33 @@
+{
+  "id": "TV_nanumanga",
+  "level": 1,
+  "level_name": {
+    "local": "Island",
+    "en": "Island"
+  },
+  "name": {
+    "local": "Nanumanga",
+    "en": "Nanumanga",
+    "slug": "nanumanga"
+  },
+  "code": {
+    "id": "TV_nanumanga",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "village": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-6.288",
+    "lon": "176.32"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tv/islands/nanumanga/",
+    "api": "https://openadmindata.org/api/tv/"
+  }
+}

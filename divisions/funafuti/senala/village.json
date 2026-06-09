@@ -1,0 +1,45 @@
+{
+  "id": "TV_funafuti_senala",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Senala",
+    "en": "Senala",
+    "slug": "senala"
+  },
+  "code": {
+    "id": "TV_funafuti_senala",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_funafuti",
+    "level": 1,
+    "name": {
+      "local": "Funafuti",
+      "en": "Funafuti",
+      "slug": "funafuti"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_funafuti",
+      "level": 1,
+      "name": {
+        "local": "Funafuti",
+        "en": "Funafuti",
+        "slug": "funafuti"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.519",
+    "lon": "179.199"
+  },
+  "metadata": {},
+  "source": {}
+}

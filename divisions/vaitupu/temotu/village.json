@@ -1,0 +1,45 @@
+{
+  "id": "TV_vaitupu_temotu",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Temotu",
+    "en": "Temotu",
+    "slug": "temotu"
+  },
+  "code": {
+    "id": "TV_vaitupu_temotu",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_vaitupu",
+    "level": 1,
+    "name": {
+      "local": "Vaitupu",
+      "en": "Vaitupu",
+      "slug": "vaitupu"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-7.47",
+    "lon": "178.672"
+  },
+  "metadata": {},
+  "source": {}
+}

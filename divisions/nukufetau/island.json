@@ -1,0 +1,33 @@
+{
+  "id": "TV_nukufetau",
+  "level": 1,
+  "level_name": {
+    "local": "Island",
+    "en": "Island"
+  },
+  "name": {
+    "local": "Nukufetau",
+    "en": "Nukufetau",
+    "slug": "nukufetau"
+  },
+  "code": {
+    "id": "TV_nukufetau",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "village": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-8.045",
+    "lon": "178.385"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/tv/islands/nukufetau/",
+    "api": "https://openadmindata.org/api/tv/"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "TV_nanumea_vao",
+  "level": 2,
+  "level_name": {
+    "local": "Village",
+    "en": "Village"
+  },
+  "name": {
+    "local": "Vao",
+    "en": "Vao",
+    "slug": "vao"
+  },
+  "code": {
+    "id": "TV_nanumea_vao",
+    "iso": null
+  },
+  "parent": {
+    "id": "TV_nanumea",
+    "level": 1,
+    "name": {
+      "local": "Nanumea",
+      "en": "Nanumea",
+      "slug": "nanumea"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "TV_nanumea",
+      "level": 1,
+      "name": {
+        "local": "Nanumea",
+        "en": "Nanumea",
+        "slug": "nanumea"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-5.68",
+    "lon": "176.121"
+  },
+  "metadata": {},
+  "source": {}
+}

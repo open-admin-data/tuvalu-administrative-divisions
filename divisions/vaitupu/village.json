@@ -1,0 +1,317 @@
+[
+  {
+    "id": "TV_vaitupu_asau",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Asau",
+      "en": "Asau",
+      "slug": "asau"
+    },
+    "code": {
+      "id": "TV_vaitupu_asau",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.49",
+      "lon": "178.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_matagi",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Matagi",
+      "en": "Matagi",
+      "slug": "matagi"
+    },
+    "code": {
+      "id": "TV_vaitupu_matagi",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.484",
+      "lon": "178.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_motufoua",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Motufoua",
+      "en": "Motufoua",
+      "slug": "motufoua"
+    },
+    "code": {
+      "id": "TV_vaitupu_motufoua",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.491",
+      "lon": "178.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_potufale",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Potufale",
+      "en": "Potufale",
+      "slug": "potufale"
+    },
+    "code": {
+      "id": "TV_vaitupu_potufale",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.484",
+      "lon": "178.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_saniuta",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Saniuta",
+      "en": "Saniuta",
+      "slug": "saniuta"
+    },
+    "code": {
+      "id": "TV_vaitupu_saniuta",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.495",
+      "lon": "178.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_temotu",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Temotu",
+      "en": "Temotu",
+      "slug": "temotu"
+    },
+    "code": {
+      "id": "TV_vaitupu_temotu",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.47",
+      "lon": "178.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "TV_vaitupu_tumaseu",
+    "level": 2,
+    "level_name": {
+      "local": "Village",
+      "en": "Village"
+    },
+    "name": {
+      "local": "Tumaseu",
+      "en": "Tumaseu",
+      "slug": "tumaseu"
+    },
+    "code": {
+      "id": "TV_vaitupu_tumaseu",
+      "iso": null
+    },
+    "parent": {
+      "id": "TV_vaitupu",
+      "level": 1,
+      "name": {
+        "local": "Vaitupu",
+        "en": "Vaitupu",
+        "slug": "vaitupu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "TV_vaitupu",
+        "level": 1,
+        "name": {
+          "local": "Vaitupu",
+          "en": "Vaitupu",
+          "slug": "vaitupu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-7.489",
+      "lon": "178.68"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
